@@ -1,0 +1,11 @@
+python-dotenv
+pdfplumber
+python-docx
+python-pptx
+pydub
+SpeechRecognition
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+pandas
+openpyxl
